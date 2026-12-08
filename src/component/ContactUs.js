@@ -33,13 +33,13 @@ const ContactUsContent = () => {
                     Address
                   </h3>
                   <p className="text-gray-700 text-xs md:text-sm">
-                    H.No 11-9-173, Ground Floor,
+                    Flat No A-505, Block A, 5th Floor,
                     <br />
-                    LaxmiNagar, Kothapet,
+                    Aparna Zenon, ORR Service Road,
                     <br />
-                    Saroornagar Mandal,
+                    Lanco Hills Link Road,
                     <br />
-                    Hyderabad, Telangana-500035
+                    Puppalaguda, Hyderabad - 500089
                   </p>
                 </div>
               </div>

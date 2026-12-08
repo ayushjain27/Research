@@ -71,8 +71,7 @@ const GrievanceRedressalContent = () => {
                   Abishek Kondagunta Venkatesh
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700 text-xs">
-                  H.No 11-9-173, Ground Floor, LaxmiNagar, Kothapet, Saroornagar
-                  Mandal, Hyderabad, Telangana-500035
+                  Flat No A-505, Block A, 5th Floor, Aparna Zenon, ORR Service Road, Lanco Hills Link Road, Puppalaguda, Hyderabad - 500089
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700">
                   +917416931626
@@ -99,8 +98,7 @@ const GrievanceRedressalContent = () => {
                   Abishek Kondagunta Venkatesh
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700 text-xs">
-                  H.No 11-9-173, Ground Floor, LaxmiNagar, Kothapet, Saroornagar
-                  Mandal, Hyderabad, Telangana-500035
+                  Flat No A-505, Block A, 5th Floor, Aparna Zenon, ORR Service Road, Lanco Hills Link Road, Puppalaguda, Hyderabad - 500089
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700">
                   +917416931626
@@ -127,8 +125,7 @@ const GrievanceRedressalContent = () => {
                   Abishek Kondagunta Venkatesh
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700 text-xs">
-                  H.No 11-9-173, Ground Floor, LaxmiNagar, Kothapet, Saroornagar
-                  Mandal, Hyderabad, Telangana-500035
+                  Flat No A-505, Block A, 5th Floor, Aparna Zenon, ORR Service Road, Lanco Hills Link Road, Puppalaguda, Hyderabad - 500089
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700">
                   +917416931626
@@ -155,8 +152,7 @@ const GrievanceRedressalContent = () => {
                   Abishek Kondagunta Venkatesh
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700 text-xs">
-                  H.No 11-9-173, Ground Floor, LaxmiNagar, Kothapet, Saroornagar
-                  Mandal, Hyderabad, Telangana-500035
+                  Flat No A-505, Block A, 5th Floor, Aparna Zenon, ORR Service Road, Lanco Hills Link Road, Puppalaguda, Hyderabad - 500089
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700">
                   +917416931626
@@ -183,8 +179,7 @@ const GrievanceRedressalContent = () => {
                   Abishek Kondagunta Venkatesh
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700 text-xs">
-                  H.No 11-9-173, Ground Floor, LaxmiNagar, Kothapet, Saroornagar
-                  Mandal, Hyderabad, Telangana-500035
+                  Flat No A-505, Block A, 5th Floor, Aparna Zenon, ORR Service Road, Lanco Hills Link Road, Puppalaguda, Hyderabad - 500089
                 </td>
                 <td className="border border-gray-200 px-3 py-2 text-gray-700">
                   +917416931626
